@@ -1,0 +1,479 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+header nav ul li {
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+header nav ul li a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 2.5em;
+}
+
+.display-products {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.display-product {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.display-product p {
+    margin: 5px 0;
+    font-size: 1.1em;
+}
+
+.display-product p a {
+    color: #333;
+    text-decoration: none;
+}
+
+.display-product p a:hover {
+    text-decoration: underline;
+}
+
+.display-product form {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.display-product input {
+    width: 60px;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px 0 0 4px;
+    box-sizing: border-box;
+}
+
+.display-product button {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.display-product button:hover {
+    background-color: #555;
+}
+
+.inscription-form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.inscription-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.inscription-form input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+    height: 40px;
+}
+
+.inscription-form button {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.inscription-form button:hover {
+    background-color: #555;
+}
+
+.inscription-form p {
+    text-align: center;
+    font-size: 0.9em;
+}
+
+.div-panier {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.div-panier p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.inline-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-container form {
+    display: flex;
+    flex-direction: row;
+}
+
+.form-container button {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.form-container button:hover {
+    background-color: #555;
+}
+
+.form-container p {
+    margin: 0 10px;
+    font-size: 1.2em;
+}
+
+.profile-info {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.display-historique {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+    justify-content: center;
+    margin: auto;
+    width: 75%;
+}
+
+.display-historique p {
+    font-size: 1.1em;
+}
+
+.historique-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.historique-item p {
+    margin: 5px 0;
+}
+
+.page-display-product {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.page-display-product img {
+    max-width: 300px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.page-display-product h2 {
+    margin: 10px 0;
+}
+
+.page-display-product p {
+    margin: 10px 0;
+    font-size: 1.2em;
+    text-align: center;
+}
+
+.page-display-product input {
+    width: 60px;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px 0 0 4px;
+    box-sizing: border-box;
+}
+
+.page-display-product button {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.page-display-product button:hover {
+    background-color: #555;
+}
+
+.product-image {
+    width: 100%;
+    height: 250px;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.product-image-page {
+    width: 100%;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+}
+
+.product-image-page img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.product-link {
+    text-decoration: none;
+    color: #333;
+}
+
+.product-link:hover {
+    text-decoration: underline;
+}
+
+.product-category {
+    font-size: 0.9em;
+    color: #777;
+}
+
+.product-category:hover {
+    color: #333;
+}
+
+.display-product-2 {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.display-product-2 p {
+    margin: 5px 0;
+    font-size: 1.1em;
+}
+
+.display-product-2 p a {
+    color: #333;
+    text-decoration: none;
+}
+
+.display-product-2 p a:hover {
+    text-decoration: underline;
+}
+
+.display-product-2 form {
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.display-product-2 input {
+    width: 60px;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+    width: 20%;
+}
+
+.display-product-2 button {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 20%;
+}
+
+.display-product-2 button:hover {
+    background-color: #555;
+}
+
+.display-product-3 {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.display-product-3 p {
+    margin: 5px 0;
+    font-size: 1.1em;
+}
+
+.display-product-3 p a {
+    color: #333;
+    text-decoration: none;
+}
+
+.display-product-3 p a:hover {
+    text-decoration: underline;
+}
+
+.display-product-3 form {
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.display-product-3 input {
+    width: 60px;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.display-product-3 button {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.display-product-3 button:hover {
+    background-color: #555;
+}
+
+.container {
+    width: 90%;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#tableLogs {
+    width: 100% !important;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#tableLogs th {
+    background-color: #333;
+    color: #ffffff;
+    padding: 12px;
+    text-align: left;
+}
+
+#tableLogs td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 0.9em;
+}
+
+#tableLogs tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* Style spécifique pour le texte "Anonyme" */
+#tableLogs td i {
+    color: #888;
+}
+
+/* Personnalisation des éléments DataTables (recherche et pagination) */
+.dataTables_wrapper .dataTables_filter input {
+    padding: 6px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.dataTables_wrapper .dataTables_length select {
+    padding: 5px;
+    border-radius: 4px;
+}
